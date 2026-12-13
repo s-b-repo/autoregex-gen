@@ -4,7 +4,7 @@ from setuptools import setup, find_packages
 
 setup(
     name="auto_regex_gen",
-    version="0.1.0",
+    version="0.1.1",
     description="A Python library to generate regex patterns from plain English descriptions.",
     author="stefan bothes",
     author_email="ixl0cepkn@mozmail.com",
